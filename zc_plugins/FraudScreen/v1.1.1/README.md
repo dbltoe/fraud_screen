@@ -244,4 +244,4 @@ See `changelog.txt` in the plugin folder. Version 1.1.1 replaces readme.html wit
 
 ## License
 
-Fraud Screen is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Fraud Screen is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 myZenCartZone.com (dbltoe).
