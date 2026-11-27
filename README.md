@@ -231,6 +231,13 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/fraud_scree
 - Optional alert email and optional per-order decision logging.
 - Screening never interrupts checkout; all processing is wrapped so that any unexpected condition leaves the order exactly as it was.
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `changelog.txt` in the plugin folder. Version 1.1.1 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
