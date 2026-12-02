@@ -186,10 +186,12 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/fraud_scree
 
 ## Version history
 
-### v1.1.1 (2026-11-11)
+### v1.1.1 (2026-12-02)
 
 - readme.html is replaced by this guide, README.md. The **ReadMe** button in Plugin Manager opens it inside the admin, for superusers only, in its own window; it is no longer a public file under `zc_plugins/`. The same README.md is at the root of the download.
 - No screening or settings changes. Upgrade in Plugin Manager; your settings and order history are kept.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 ### v1.1.0 (2026-10-29)
 
