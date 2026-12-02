@@ -88,7 +88,7 @@ return [
         . 'and repeat use of a phone number or delivery address by a <em>different</em> customer.<br><br>'
         . 'Installs switched off. Configure the rules, run in log-only mode for a few days to see what would '
         . 'have been held, then enable it.' . $fsLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Plugins Library's Plugin ID for Fraud Screen (zen-cart.com/plugins/fraud-screen). It must stay
     // an unquoted integer: the Library's stamper only matches a bare number, so a quoted value can't be
     // corrected in the copy it serves.

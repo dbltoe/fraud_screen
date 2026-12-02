@@ -1,6 +1,6 @@
 # Fraud Screen
 
-Version 1.1.1 · Zen Cart 2.1.0 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.1.1 · Zen Cart 2.1.0 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Scores each incoming order against configurable fraud signals and, when the score reaches your threshold, moves the order to a review status and records why.
 
