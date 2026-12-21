@@ -1,5 +1,10 @@
 Fraud Screen for Zen Cart
 
+v1.1.2 (2026-12-20)
+- Tested on Zen Cart 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+  No other changes.
+- Upgrade in Plugin Manager; your settings and order history are kept.
+
 v1.1.1 (2026-12-02)
 - readme.html is replaced by README.md. The ReadMe button in Plugin Manager
   opens it inside the admin, for superusers only, in its own window; it is no

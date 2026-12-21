@@ -1,6 +1,6 @@
 # Fraud Screen
 
-Version 1.1.1 · Zen Cart 2.1.0 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.1.2 · Zen Cart 2.1.0 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Scores each incoming order against configurable fraud signals and, when the score reaches your threshold, moves the order to a review status and records why.
 
@@ -64,7 +64,7 @@ A screen that keeps holding a customer you know is genuine — a dropshipper, a 
 
 ## Installing
 
-1. Copy the `zc_plugins/FraudScreen` directory from the download into your store's `zc_plugins/` directory, so that it lands at `<store root>/zc_plugins/FraudScreen/v1.1.1/`. Nothing goes anywhere else.
+1. Copy the `zc_plugins/FraudScreen` directory from the download into your store's `zc_plugins/` directory, so that it lands at `<store root>/zc_plugins/FraudScreen/v1.1.2/`. Nothing goes anywhere else.
 2. In your admin, go to **Modules → Plugin Manager**, select **Fraud Screen** and click **Install**.
 
 It installs switched **off**, so nothing is screened until you have set it up as described below.
@@ -186,6 +186,11 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/fraud_scree
 
 ## Version history
 
+### v1.1.2 (2026-12-20)
+
+- Tested on Zen Cart 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions. No other changes.
+- Upgrade in Plugin Manager; your settings and order history are kept.
+
 ### v1.1.1 (2026-12-02)
 
 - readme.html is replaced by this guide, README.md. The **ReadMe** button in Plugin Manager opens it inside the admin, for superusers only, in its own window; it is no longer a public file under `zc_plugins/`. The same README.md is at the root of the download.
@@ -242,7 +247,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `changelog.txt` in the plugin folder. Version 1.1.1 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `changelog.txt` in the plugin folder. Version 1.1.2 adds Zen Cart 2.1.1 and 2.2.3 to the manifest's list of supported versions.
 
 ## License
 

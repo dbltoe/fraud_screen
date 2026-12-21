@@ -76,7 +76,7 @@ $fsLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.1.1',
+    'pluginVersion' => 'v1.1.2',
     'pluginName' => 'Fraud Screen',
     'pluginDescription' =>
         'Scores each incoming order against configurable fraud signals and, when the score reaches your '
@@ -98,7 +98,7 @@ return [
     // encapsulated-plugin installer helpers, both present since v2.1.0. Listed through the
     // v3.0.0 track since nothing here depends on version-specific core internals.
     //
-    'zcVersions' => ['v2.1.0', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $fsGithubUrl,
     'pluginGroups' => [],
